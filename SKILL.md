@@ -134,7 +134,7 @@ ou « comment le partager » :
 
 ## Illustrations
 
-Le skill embarque 7 illustrations autonomes dans `assets/` (fichiers `.svg`).
+Le skill embarque 10 illustrations autonomes dans `assets/` (fichiers `.svg`).
 Le **catalogue** — pour chacune : ce qu'elle montre et **à quel moment**
 l'afficher — est dans `references/illustrations.md`. À noter : en plus des
 modules 0 à 7, `references/modules.md` contient un **encart transversal
@@ -153,7 +153,7 @@ clés.
 
 ## Fichiers du skill
 
-- `references/modules.md` — le cœur pédagogique (les 7 scripts).
+- `references/modules.md` — le cœur pédagogique (les 8 modules + l'encart).
 - `references/illustrations.md` — le catalogue d'illustrations + déclencheurs.
 - `references/partage-installation.md` — annexe : installer et partager un skill.
 - `assets/01-structure-skill.svg`

@@ -113,10 +113,16 @@
 
 ---
 
-## Ordre d'apparition recommandé (parcours complet 1→7)
-1. `01-structure-skill` (M1)
-2. `03-frise-tokens` (M4)
-3. `02-architecture-couches` (M5)
-4. `05-remplissage-fenetre` (M6)
-5. `04-composition-tokens` (M6)
-6. `06-debordement` (M7)
+## Ordre d'apparition recommandé (parcours complet 0→7)
+1. `09-pourquoi-les-skills` (M0)
+2. `01-structure-skill` (M1)
+3. `08-activation-skill` (M2)
+4. `10-comment-le-modele-charge` (M3)
+5. `03-frise-tokens` (M4)
+6. `02-architecture-couches` (M5)
+7. `05-remplissage-fenetre` (M6)
+8. `04-composition-tokens` (M6)
+9. `06-debordement` (M7)
+
+Hors parcours : `07-skill-mcp-plugin` accompagne l'encart transversal
+« Skill, MCP, Plugin », à afficher quand cet encart est mobilisé.

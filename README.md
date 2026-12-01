@@ -5,6 +5,13 @@ schémas, comment fonctionnent les *skills* de Claude et sa *fenêtre de context
 — structure d'un skill, déclenchement, chaîne de tokens, architecture du
 contexte, ordres de grandeur, débordement, et hygiène du contexte.
 
+## Compatibilité
+
+Ce skill est conçu pour **Claude** (claude.ai, Claude Desktop, Claude Code) et
+**Cowork**. Il n'est pas prévu pour d'autres assistants (ChatGPT, Gemini…) : il
+peut s'y installer, mais les illustrations ne s'y affichent pas, car elles
+reposent sur l'outil de rendu visuel de Claude.
+
 ## ⬇️ Télécharger le skill
 
 1. Sur la page d'accueil de ce dépôt GitHub, cliquez sur le bouton vert **`<> Code`**.
@@ -21,7 +28,7 @@ contexte, ordres de grandeur, débordement, et hygiène du contexte.
 
 ## Installation
 
-### Dans l'app Claude (claude.ai) et Claude Desktop
+### Dans l'app Claude (claude.ai), Claude Desktop et Cowork
 1. Téléchargez le fichier ZIP du dépôt (voir **Télécharger le skill** ci-dessus).
 2. Dans Claude, allez dans **Customize** (Personnaliser) → **Skills** (Compétences) → **« + »** → **« + Create skill »** (Créer une compétence) → **« Upload a skill »** (Importer une compétence).
 3. Téléversez le fichier `.zip` téléchargé.
