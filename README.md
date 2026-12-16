@@ -71,7 +71,7 @@ Créé par [Jean Noël Lefebvre (L5J)](https://cv-jean-noel.netlify.app/). Distr
       <h3><a href="https://cv-jean-noel.netlify.app/">Jean-Noël Lefebvre</a></h3>
       <p><strong>Développeur &amp; formateur en IA générative</strong></p>
       <p>De l'électronique embarquée aux agents IA, mon fil conducteur reste le même : comprendre un besoin, concevoir un outil utile et rendre la technologie accessible.</p>
-      <p>Mon parcours associe plus de 35 ans de R&amp;D, d'innovation et de transmission. Aujourd'hui, avec <strong>Le Cinquième Jour</strong>, je conçois des solutions d'IA générative et j'accompagne leur adoption par la formation : agents IA, RAG et développement assisté par IA.</p>
+      <p>Mon parcours associe plus de 35 ans de R&amp;D, d'innovation et de transmission. Aujourd'hui, j'exerce en freelance sous le nom <strong>Le Cinquième Jour</strong>, avec deux activités : je développe des solutions agentiques (agents, RAG…), et je forme à l'IA générative et au développement assisté par IA.</p>
       <p><code>Électronique &amp; logiciel embarqué</code> <code>Agents IA &amp; RAG</code> <code>Formation &amp; pédagogie</code></p>
       <p><a href="https://cv-jean-noel.netlify.app/"><strong>Découvrir mon CV interactif ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jnlootsidebox/">Me retrouver sur LinkedIn ↗</a></p>
     </td>
