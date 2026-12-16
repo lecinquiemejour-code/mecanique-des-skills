@@ -64,7 +64,7 @@ Créé par [Jean Noël Lefebvre (L5J)](https://cv-jean-noel.netlify.app/). Distr
 <table>
   <tr>
     <td width="170" align="center" valign="top">
-      <img src="https://3d-pad.netlify.app/assets/jean-noel-lefebvre.webp" width="130" alt="Portrait de Jean-Noël Lefebvre"><br>
+      <img src="https://raw.githubusercontent.com/lecinquiemejour-code/lecinquiemejour-code/main/assets/jean-noel-lefebvre-rond.png" width="130" alt="Portrait de Jean-Noël Lefebvre"><br>
       <sub>Lyon · France</sub>
     </td>
     <td valign="top">
